@@ -1,0 +1,6211 @@
+{
+  "image_name": "page_20",
+  "source": "page_20.png",
+  "symbols_found": 282,
+  "symbols": [
+    {
+      "file": "page_20_symbol_0000.png",
+      "bbox": [
+        4825,
+        4402,
+        36,
+        47
+      ],
+      "features": {
+        "bbox": [
+          4828,
+          4406,
+          30,
+          39
+        ],
+        "area": 1170,
+        "depth": 0,
+        "fill_ratio": 0.6,
+        "type": "symbol",
+        "asp": 1.3
+      }
+    },
+    {
+      "file": "page_20_symbol_0001.png",
+      "bbox": [
+        4766,
+        4402,
+        33,
+        47
+      ],
+      "features": {
+        "bbox": [
+          4769,
+          4406,
+          27,
+          39
+        ],
+        "area": 1053,
+        "depth": 0,
+        "fill_ratio": 0.38,
+        "type": "symbol",
+        "asp": 1.4
+      }
+    },
+    {
+      "file": "page_20_symbol_0002.png",
+      "bbox": [
+        3178,
+        4261,
+        58,
+        64
+      ],
+      "features": {
+        "bbox": [
+          3183,
+          4267,
+          48,
+          52
+        ],
+        "area": 2496,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0003.png",
+      "bbox": [
+        3179,
+        4188,
+        55,
+        62
+      ],
+      "features": {
+        "bbox": [
+          3184,
+          4194,
+          45,
+          50
+        ],
+        "area": 2250,
+        "depth": 0,
+        "fill_ratio": 0.81,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0004.png",
+      "bbox": [
+        3378,
+        4186,
+        58,
+        62
+      ],
+      "features": {
+        "bbox": [
+          3383,
+          4192,
+          48,
+          50
+        ],
+        "area": 2400,
+        "depth": 0,
+        "fill_ratio": 0.56,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0005.png",
+      "bbox": [
+        2978,
+        4186,
+        58,
+        62
+      ],
+      "features": {
+        "bbox": [
+          2983,
+          4192,
+          48,
+          50
+        ],
+        "area": 2400,
+        "depth": 0,
+        "fill_ratio": 0.56,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0006.png",
+      "bbox": [
+        3719,
+        4157,
+        35,
+        36
+      ],
+      "features": {
+        "bbox": [
+          3722,
+          4160,
+          29,
+          30
+        ],
+        "area": 870,
+        "depth": 0,
+        "fill_ratio": 0.75,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0007.png",
+      "bbox": [
+        3487,
+        4106,
+        62,
+        58
+      ],
+      "features": {
+        "bbox": [
+          3493,
+          4111,
+          50,
+          48
+        ],
+        "area": 2400,
+        "depth": 0,
+        "fill_ratio": 0.55,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0008.png",
+      "bbox": [
+        2893,
+        4106,
+        63,
+        58
+      ],
+      "features": {
+        "bbox": [
+          2899,
+          4111,
+          51,
+          48
+        ],
+        "area": 2448,
+        "depth": 0,
+        "fill_ratio": 0.55,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0009.png",
+      "bbox": [
+        5927,
+        4086,
+        63,
+        55
+      ],
+      "features": {
+        "bbox": [
+          5933,
+          4091,
+          51,
+          45
+        ],
+        "area": 2295,
+        "depth": 0,
+        "fill_ratio": 0.82,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0010.png",
+      "bbox": [
+        5994,
+        4085,
+        64,
+        57
+      ],
+      "features": {
+        "bbox": [
+          6000,
+          4090,
+          52,
+          47
+        ],
+        "area": 2444,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0011.png",
+      "bbox": [
+        5799,
+        4044,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          5804,
+          4055,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0012.png",
+      "bbox": [
+        5549,
+        4044,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          5554,
+          4055,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0013.png",
+      "bbox": [
+        5299,
+        4044,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          5304,
+          4055,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0014.png",
+      "bbox": [
+        5049,
+        4044,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          5054,
+          4055,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0015.png",
+      "bbox": [
+        4799,
+        4044,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          4804,
+          4055,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0016.png",
+      "bbox": [
+        4549,
+        4044,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          4554,
+          4055,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0017.png",
+      "bbox": [
+        4299,
+        4044,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          4304,
+          4055,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0018.png",
+      "bbox": [
+        4007,
+        4044,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          4012,
+          4055,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0019.png",
+      "bbox": [
+        3807,
+        4044,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          3812,
+          4055,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0020.png",
+      "bbox": [
+        3607,
+        4044,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          3612,
+          4055,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0021.png",
+      "bbox": [
+        5887,
+        3942,
+        55,
+        63
+      ],
+      "features": {
+        "bbox": [
+          5892,
+          3948,
+          45,
+          51
+        ],
+        "area": 2295,
+        "depth": 0,
+        "fill_ratio": 0.81,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0022.png",
+      "bbox": [
+        5083,
+        3942,
+        55,
+        63
+      ],
+      "features": {
+        "bbox": [
+          5088,
+          3948,
+          45,
+          51
+        ],
+        "area": 2295,
+        "depth": 0,
+        "fill_ratio": 0.81,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0023.png",
+      "bbox": [
+        2891,
+        3907,
+        63,
+        55
+      ],
+      "features": {
+        "bbox": [
+          2897,
+          3912,
+          51,
+          45
+        ],
+        "area": 2295,
+        "depth": 0,
+        "fill_ratio": 0.79,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0024.png",
+      "bbox": [
+        2817,
+        3906,
+        63,
+        57
+      ],
+      "features": {
+        "bbox": [
+          2823,
+          3911,
+          51,
+          47
+        ],
+        "area": 2397,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0025.png",
+      "bbox": [
+        5768,
+        3855,
+        58,
+        58
+      ],
+      "features": {
+        "bbox": [
+          5773,
+          3860,
+          48,
+          48
+        ],
+        "area": 2304,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0026.png",
+      "bbox": [
+        5321,
+        3855,
+        57,
+        58
+      ],
+      "features": {
+        "bbox": [
+          5326,
+          3860,
+          47,
+          48
+        ],
+        "area": 2256,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0027.png",
+      "bbox": [
+        4873,
+        3855,
+        58,
+        58
+      ],
+      "features": {
+        "bbox": [
+          4878,
+          3860,
+          48,
+          48
+        ],
+        "area": 2304,
+        "depth": 0,
+        "fill_ratio": 0.51,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0028.png",
+      "bbox": [
+        4426,
+        3855,
+        57,
+        58
+      ],
+      "features": {
+        "bbox": [
+          4431,
+          3860,
+          47,
+          48
+        ],
+        "area": 2256,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0029.png",
+      "bbox": [
+        3807,
+        3744,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          3812,
+          3755,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0030.png",
+      "bbox": [
+        3607,
+        3744,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          3612,
+          3755,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0031.png",
+      "bbox": [
+        6936,
+        4576,
+        56,
+        45
+      ],
+      "features": {
+        "bbox": [
+          6941,
+          4580,
+          46,
+          37
+        ],
+        "area": 1702,
+        "depth": 4,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0032.png",
+      "bbox": [
+        6904,
+        4174,
+        63,
+        45
+      ],
+      "features": {
+        "bbox": [
+          6910,
+          4178,
+          51,
+          37
+        ],
+        "area": 1887,
+        "depth": 4,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.4
+      }
+    },
+    {
+      "file": "page_20_symbol_0033.png",
+      "bbox": [
+        6862,
+        4174,
+        26,
+        45
+      ],
+      "features": {
+        "bbox": [
+          6864,
+          4178,
+          22,
+          37
+        ],
+        "area": 814,
+        "depth": 4,
+        "fill_ratio": 0.56,
+        "type": "symbol",
+        "asp": 1.7
+      }
+    },
+    {
+      "file": "page_20_symbol_0034.png",
+      "bbox": [
+        6788,
+        4173,
+        66,
+        47
+      ],
+      "features": {
+        "bbox": [
+          6794,
+          4177,
+          54,
+          39
+        ],
+        "area": 2106,
+        "depth": 4,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.4
+      }
+    },
+    {
+      "file": "page_20_symbol_0035.png",
+      "bbox": [
+        6694,
+        4173,
+        65,
+        47
+      ],
+      "features": {
+        "bbox": [
+          6700,
+          4177,
+          53,
+          39
+        ],
+        "area": 2067,
+        "depth": 4,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.4
+      }
+    },
+    {
+      "file": "page_20_symbol_0036.png",
+      "bbox": [
+        6669,
+        3763,
+        347,
+        190
+      ],
+      "features": {
+        "bbox": [
+          6702,
+          3781,
+          281,
+          154
+        ],
+        "area": 43274,
+        "depth": 4,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.8
+      }
+    },
+    {
+      "file": "page_20_symbol_0037.png",
+      "bbox": [
+        3487,
+        3706,
+        62,
+        57
+      ],
+      "features": {
+        "bbox": [
+          3493,
+          3711,
+          50,
+          47
+        ],
+        "area": 2350,
+        "depth": 0,
+        "fill_ratio": 0.55,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0038.png",
+      "bbox": [
+        2893,
+        3706,
+        63,
+        57
+      ],
+      "features": {
+        "bbox": [
+          2899,
+          3711,
+          51,
+          47
+        ],
+        "area": 2397,
+        "depth": 0,
+        "fill_ratio": 0.55,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0039.png",
+      "bbox": [
+        3378,
+        3687,
+        58,
+        62
+      ],
+      "features": {
+        "bbox": [
+          3383,
+          3693,
+          48,
+          50
+        ],
+        "area": 2400,
+        "depth": 0,
+        "fill_ratio": 0.55,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0040.png",
+      "bbox": [
+        2978,
+        3687,
+        58,
+        62
+      ],
+      "features": {
+        "bbox": [
+          2983,
+          3693,
+          48,
+          50
+        ],
+        "area": 2400,
+        "depth": 0,
+        "fill_ratio": 0.55,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0041.png",
+      "bbox": [
+        5544,
+        3630,
+        58,
+        58
+      ],
+      "features": {
+        "bbox": [
+          5549,
+          3635,
+          48,
+          48
+        ],
+        "area": 2304,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0042.png",
+      "bbox": [
+        5097,
+        3630,
+        58,
+        58
+      ],
+      "features": {
+        "bbox": [
+          5102,
+          3635,
+          48,
+          48
+        ],
+        "area": 2304,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0043.png",
+      "bbox": [
+        4649,
+        3630,
+        58,
+        58
+      ],
+      "features": {
+        "bbox": [
+          4654,
+          3635,
+          48,
+          48
+        ],
+        "area": 2304,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0044.png",
+      "bbox": [
+        4202,
+        3630,
+        58,
+        58
+      ],
+      "features": {
+        "bbox": [
+          4207,
+          3635,
+          48,
+          48
+        ],
+        "area": 2304,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0045.png",
+      "bbox": [
+        3982,
+        3572,
+        99,
+        99
+      ],
+      "features": {
+        "bbox": [
+          3991,
+          3581,
+          81,
+          81
+        ],
+        "area": 6561,
+        "depth": 0,
+        "fill_ratio": 0.58,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0046.png",
+      "bbox": [
+        3636,
+        3571,
+        46,
+        99
+      ],
+      "features": {
+        "bbox": [
+          3640,
+          3580,
+          38,
+          81
+        ],
+        "area": 3078,
+        "depth": 0,
+        "fill_ratio": 0.63,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0047.png",
+      "bbox": [
+        3481,
+        3543,
+        121,
+        58
+      ],
+      "features": {
+        "bbox": [
+          3492,
+          3548,
+          99,
+          48
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0048.png",
+      "bbox": [
+        3231,
+        3543,
+        121,
+        58
+      ],
+      "features": {
+        "bbox": [
+          3242,
+          3548,
+          99,
+          48
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0049.png",
+      "bbox": [
+        2981,
+        3543,
+        121,
+        58
+      ],
+      "features": {
+        "bbox": [
+          2992,
+          3548,
+          99,
+          48
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0050.png",
+      "bbox": [
+        3701,
+        3539,
+        120,
+        58
+      ],
+      "features": {
+        "bbox": [
+          3712,
+          3544,
+          98,
+          48
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0051.png",
+      "bbox": [
+        5768,
+        3405,
+        58,
+        58
+      ],
+      "features": {
+        "bbox": [
+          5773,
+          3410,
+          48,
+          48
+        ],
+        "area": 2304,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0052.png",
+      "bbox": [
+        5321,
+        3405,
+        57,
+        58
+      ],
+      "features": {
+        "bbox": [
+          5326,
+          3410,
+          47,
+          48
+        ],
+        "area": 2256,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0053.png",
+      "bbox": [
+        4873,
+        3405,
+        58,
+        58
+      ],
+      "features": {
+        "bbox": [
+          4878,
+          3410,
+          48,
+          48
+        ],
+        "area": 2304,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0054.png",
+      "bbox": [
+        4426,
+        3405,
+        57,
+        58
+      ],
+      "features": {
+        "bbox": [
+          4431,
+          3410,
+          47,
+          48
+        ],
+        "area": 2256,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0055.png",
+      "bbox": [
+        3481,
+        3393,
+        121,
+        58
+      ],
+      "features": {
+        "bbox": [
+          3492,
+          3398,
+          99,
+          48
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0056.png",
+      "bbox": [
+        3231,
+        3393,
+        121,
+        58
+      ],
+      "features": {
+        "bbox": [
+          3242,
+          3398,
+          99,
+          48
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0057.png",
+      "bbox": [
+        2981,
+        3393,
+        121,
+        58
+      ],
+      "features": {
+        "bbox": [
+          2992,
+          3398,
+          99,
+          48
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0058.png",
+      "bbox": [
+        3701,
+        3288,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3712,
+          3293,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0059.png",
+      "bbox": [
+        3264,
+        3242,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          3269,
+          3253,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.86,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0060.png",
+      "bbox": [
+        6700,
+        3145,
+        95,
+        208
+      ],
+      "features": {
+        "bbox": [
+          6709,
+          3165,
+          77,
+          168
+        ],
+        "area": 12936,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 2.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0061.png",
+      "bbox": [
+        5544,
+        3180,
+        58,
+        58
+      ],
+      "features": {
+        "bbox": [
+          5549,
+          3185,
+          48,
+          48
+        ],
+        "area": 2304,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0062.png",
+      "bbox": [
+        5097,
+        3180,
+        58,
+        58
+      ],
+      "features": {
+        "bbox": [
+          5102,
+          3185,
+          48,
+          48
+        ],
+        "area": 2304,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0063.png",
+      "bbox": [
+        4649,
+        3180,
+        58,
+        58
+      ],
+      "features": {
+        "bbox": [
+          4654,
+          3185,
+          48,
+          48
+        ],
+        "area": 2304,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0064.png",
+      "bbox": [
+        4202,
+        3180,
+        58,
+        58
+      ],
+      "features": {
+        "bbox": [
+          4207,
+          3185,
+          48,
+          48
+        ],
+        "area": 2304,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0065.png",
+      "bbox": [
+        2988,
+        3164,
+        121,
+        58
+      ],
+      "features": {
+        "bbox": [
+          2999,
+          3169,
+          99,
+          48
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0066.png",
+      "bbox": [
+        3459,
+        3155,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3470,
+          3160,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0067.png",
+      "bbox": [
+        3701,
+        3038,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3712,
+          3043,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0068.png",
+      "bbox": [
+        3188,
+        3014,
+        121,
+        58
+      ],
+      "features": {
+        "bbox": [
+          3199,
+          3019,
+          99,
+          48
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0069.png",
+      "bbox": [
+        2988,
+        3014,
+        121,
+        58
+      ],
+      "features": {
+        "bbox": [
+          2999,
+          3019,
+          99,
+          48
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0070.png",
+      "bbox": [
+        6703,
+        3001,
+        90,
+        87
+      ],
+      "features": {
+        "bbox": [
+          6711,
+          3009,
+          74,
+          71
+        ],
+        "area": 5254,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0071.png",
+      "bbox": [
+        3459,
+        3005,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3470,
+          3010,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0072.png",
+      "bbox": [
+        5994,
+        2996,
+        64,
+        58
+      ],
+      "features": {
+        "bbox": [
+          6000,
+          3001,
+          52,
+          48
+        ],
+        "area": 2496,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0073.png",
+      "bbox": [
+        5768,
+        2955,
+        58,
+        57
+      ],
+      "features": {
+        "bbox": [
+          5773,
+          2960,
+          48,
+          47
+        ],
+        "area": 2256,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0074.png",
+      "bbox": [
+        5321,
+        2955,
+        57,
+        57
+      ],
+      "features": {
+        "bbox": [
+          5326,
+          2960,
+          47,
+          47
+        ],
+        "area": 2209,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0075.png",
+      "bbox": [
+        4873,
+        2955,
+        58,
+        57
+      ],
+      "features": {
+        "bbox": [
+          4878,
+          2960,
+          48,
+          47
+        ],
+        "area": 2256,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0076.png",
+      "bbox": [
+        4426,
+        2955,
+        57,
+        57
+      ],
+      "features": {
+        "bbox": [
+          4431,
+          2960,
+          47,
+          47
+        ],
+        "area": 2209,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0077.png",
+      "bbox": [
+        3978,
+        2955,
+        58,
+        57
+      ],
+      "features": {
+        "bbox": [
+          3983,
+          2960,
+          48,
+          47
+        ],
+        "area": 2256,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0078.png",
+      "bbox": [
+        6700,
+        2380,
+        95,
+        576
+      ],
+      "features": {
+        "bbox": [
+          6709,
+          2435,
+          77,
+          466
+        ],
+        "area": 35882,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 6.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0079.png",
+      "bbox": [
+        3701,
+        2788,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3712,
+          2793,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0080.png",
+      "bbox": [
+        3887,
+        2784,
+        63,
+        55
+      ],
+      "features": {
+        "bbox": [
+          3893,
+          2789,
+          51,
+          45
+        ],
+        "area": 2295,
+        "depth": 0,
+        "fill_ratio": 0.8,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0081.png",
+      "bbox": [
+        5824,
+        2779,
+        43,
+        43
+      ],
+      "features": {
+        "bbox": [
+          5828,
+          2783,
+          35,
+          35
+        ],
+        "area": 1225,
+        "depth": 0,
+        "fill_ratio": 0.51,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0082.png",
+      "bbox": [
+        3340,
+        2770,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3351,
+          2775,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0083.png",
+      "bbox": [
+        2990,
+        2770,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3001,
+          2775,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0084.png",
+      "bbox": [
+        5475,
+        2750,
+        43,
+        43
+      ],
+      "features": {
+        "bbox": [
+          5479,
+          2754,
+          35,
+          35
+        ],
+        "area": 1225,
+        "depth": 0,
+        "fill_ratio": 0.52,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0085.png",
+      "bbox": [
+        5097,
+        2730,
+        58,
+        57
+      ],
+      "features": {
+        "bbox": [
+          5102,
+          2735,
+          48,
+          47
+        ],
+        "area": 2256,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0086.png",
+      "bbox": [
+        4649,
+        2730,
+        58,
+        58
+      ],
+      "features": {
+        "bbox": [
+          4654,
+          2735,
+          48,
+          48
+        ],
+        "area": 2304,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0087.png",
+      "bbox": [
+        4202,
+        2730,
+        58,
+        57
+      ],
+      "features": {
+        "bbox": [
+          4207,
+          2735,
+          48,
+          47
+        ],
+        "area": 2256,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0088.png",
+      "bbox": [
+        3340,
+        2620,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3351,
+          2625,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0089.png",
+      "bbox": [
+        2990,
+        2620,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3001,
+          2625,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0090.png",
+      "bbox": [
+        3566,
+        2597,
+        59,
+        121
+      ],
+      "features": {
+        "bbox": [
+          3571,
+          2608,
+          49,
+          99
+        ],
+        "area": 4851,
+        "depth": 1,
+        "fill_ratio": 0.86,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0091.png",
+      "bbox": [
+        5634,
+        2586,
+        43,
+        43
+      ],
+      "features": {
+        "bbox": [
+          5638,
+          2590,
+          35,
+          35
+        ],
+        "area": 1225,
+        "depth": 0,
+        "fill_ratio": 0.51,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0092.png",
+      "bbox": [
+        5285,
+        2557,
+        43,
+        43
+      ],
+      "features": {
+        "bbox": [
+          5289,
+          2561,
+          35,
+          35
+        ],
+        "area": 1225,
+        "depth": 0,
+        "fill_ratio": 0.52,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0093.png",
+      "bbox": [
+        2019,
+        2550,
+        57,
+        64
+      ],
+      "features": {
+        "bbox": [
+          2024,
+          2556,
+          47,
+          52
+        ],
+        "area": 2444,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0094.png",
+      "bbox": [
+        3701,
+        2538,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3712,
+          2543,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0095.png",
+      "bbox": [
+        4873,
+        2505,
+        58,
+        57
+      ],
+      "features": {
+        "bbox": [
+          4878,
+          2510,
+          48,
+          47
+        ],
+        "area": 2256,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0096.png",
+      "bbox": [
+        4426,
+        2505,
+        57,
+        57
+      ],
+      "features": {
+        "bbox": [
+          4431,
+          2510,
+          47,
+          47
+        ],
+        "area": 2209,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0097.png",
+      "bbox": [
+        3978,
+        2505,
+        58,
+        57
+      ],
+      "features": {
+        "bbox": [
+          3983,
+          2510,
+          48,
+          47
+        ],
+        "area": 2256,
+        "depth": 0,
+        "fill_ratio": 0.51,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0098.png",
+      "bbox": [
+        2020,
+        2475,
+        55,
+        63
+      ],
+      "features": {
+        "bbox": [
+          2025,
+          2481,
+          45,
+          51
+        ],
+        "area": 2295,
+        "depth": 0,
+        "fill_ratio": 0.81,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0099.png",
+      "bbox": [
+        5792,
+        2423,
+        43,
+        43
+      ],
+      "features": {
+        "bbox": [
+          5796,
+          2427,
+          35,
+          35
+        ],
+        "area": 1225,
+        "depth": 0,
+        "fill_ratio": 0.53,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0100.png",
+      "bbox": [
+        2893,
+        2415,
+        63,
+        55
+      ],
+      "features": {
+        "bbox": [
+          2899,
+          2420,
+          51,
+          45
+        ],
+        "area": 2295,
+        "depth": 0,
+        "fill_ratio": 0.8,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0101.png",
+      "bbox": [
+        3840,
+        2393,
+        46,
+        99
+      ],
+      "features": {
+        "bbox": [
+          3844,
+          2402,
+          38,
+          81
+        ],
+        "area": 3078,
+        "depth": 0,
+        "fill_ratio": 0.62,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0102.png",
+      "bbox": [
+        5444,
+        2393,
+        43,
+        43
+      ],
+      "features": {
+        "bbox": [
+          5448,
+          2397,
+          35,
+          35
+        ],
+        "area": 1225,
+        "depth": 0,
+        "fill_ratio": 0.51,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0103.png",
+      "bbox": [
+        3507,
+        2382,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          3512,
+          2393,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0104.png",
+      "bbox": [
+        3257,
+        2382,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          3262,
+          2393,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0105.png",
+      "bbox": [
+        3007,
+        2382,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          3012,
+          2393,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0106.png",
+      "bbox": [
+        2643,
+        2383,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          2648,
+          2394,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0107.png",
+      "bbox": [
+        2393,
+        2383,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          2398,
+          2394,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0108.png",
+      "bbox": [
+        2143,
+        2383,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          2148,
+          2394,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0109.png",
+      "bbox": [
+        5095,
+        2364,
+        43,
+        43
+      ],
+      "features": {
+        "bbox": [
+          5099,
+          2368,
+          35,
+          35
+        ],
+        "area": 1225,
+        "depth": 0,
+        "fill_ratio": 0.51,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0110.png",
+      "bbox": [
+        6700,
+        2165,
+        93,
+        253
+      ],
+      "features": {
+        "bbox": [
+          6709,
+          2189,
+          75,
+          205
+        ],
+        "area": 15375,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 2.7
+      }
+    },
+    {
+      "file": "page_20_symbol_0111.png",
+      "bbox": [
+        2133,
+        2313,
+        44,
+        44
+      ],
+      "features": {
+        "bbox": [
+          2137,
+          2317,
+          36,
+          36
+        ],
+        "area": 1296,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0112.png",
+      "bbox": [
+        3701,
+        2288,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3712,
+          2293,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0113.png",
+      "bbox": [
+        1987,
+        2289,
+        120,
+        58
+      ],
+      "features": {
+        "bbox": [
+          1998,
+          2294,
+          98,
+          48
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0114.png",
+      "bbox": [
+        4649,
+        2280,
+        58,
+        57
+      ],
+      "features": {
+        "bbox": [
+          4654,
+          2285,
+          48,
+          47
+        ],
+        "area": 2256,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0115.png",
+      "bbox": [
+        4202,
+        2280,
+        58,
+        57
+      ],
+      "features": {
+        "bbox": [
+          4207,
+          2285,
+          48,
+          47
+        ],
+        "area": 2256,
+        "depth": 0,
+        "fill_ratio": 0.51,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0116.png",
+      "bbox": [
+        5602,
+        2230,
+        44,
+        44
+      ],
+      "features": {
+        "bbox": [
+          5606,
+          2234,
+          36,
+          36
+        ],
+        "area": 1296,
+        "depth": 0,
+        "fill_ratio": 0.54,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0117.png",
+      "bbox": [
+        3537,
+        2211,
+        59,
+        120
+      ],
+      "features": {
+        "bbox": [
+          3542,
+          2222,
+          49,
+          98
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.86,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0118.png",
+      "bbox": [
+        5254,
+        2200,
+        43,
+        43
+      ],
+      "features": {
+        "bbox": [
+          5258,
+          2204,
+          35,
+          35
+        ],
+        "area": 1225,
+        "depth": 0,
+        "fill_ratio": 0.51,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0119.png",
+      "bbox": [
+        4873,
+        2054,
+        58,
+        58
+      ],
+      "features": {
+        "bbox": [
+          4878,
+          2059,
+          48,
+          48
+        ],
+        "area": 2304,
+        "depth": 0,
+        "fill_ratio": 0.52,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0120.png",
+      "bbox": [
+        4426,
+        2054,
+        57,
+        58
+      ],
+      "features": {
+        "bbox": [
+          4431,
+          2059,
+          47,
+          48
+        ],
+        "area": 2256,
+        "depth": 0,
+        "fill_ratio": 0.5,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0121.png",
+      "bbox": [
+        3978,
+        2054,
+        58,
+        58
+      ],
+      "features": {
+        "bbox": [
+          3983,
+          2059,
+          48,
+          48
+        ],
+        "area": 2304,
+        "depth": 0,
+        "fill_ratio": 0.51,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0122.png",
+      "bbox": [
+        2945,
+        2167,
+        493,
+        58
+      ],
+      "features": {
+        "bbox": [
+          2992,
+          2172,
+          399,
+          48
+        ],
+        "area": 19152,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 8.3
+      }
+    },
+    {
+      "file": "page_20_symbol_0123.png",
+      "bbox": [
+        5412,
+        2037,
+        44,
+        43
+      ],
+      "features": {
+        "bbox": [
+          5416,
+          2041,
+          36,
+          35
+        ],
+        "area": 1260,
+        "depth": 0,
+        "fill_ratio": 0.54,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0124.png",
+      "bbox": [
+        3701,
+        2038,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3712,
+          2043,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0125.png",
+      "bbox": [
+        6700,
+        2020,
+        95,
+        59
+      ],
+      "features": {
+        "bbox": [
+          6709,
+          2025,
+          77,
+          49
+        ],
+        "area": 3773,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.6
+      }
+    },
+    {
+      "file": "page_20_symbol_0126.png",
+      "bbox": [
+        5063,
+        2007,
+        44,
+        44
+      ],
+      "features": {
+        "bbox": [
+          5067,
+          2011,
+          36,
+          36
+        ],
+        "area": 1296,
+        "depth": 0,
+        "fill_ratio": 0.53,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0127.png",
+      "bbox": [
+        3887,
+        1928,
+        62,
+        55
+      ],
+      "features": {
+        "bbox": [
+          3893,
+          1933,
+          50,
+          45
+        ],
+        "area": 2250,
+        "depth": 0,
+        "fill_ratio": 0.81,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0128.png",
+      "bbox": [
+        5631,
+        1892,
+        121,
+        58
+      ],
+      "features": {
+        "bbox": [
+          5642,
+          1897,
+          99,
+          48
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.86,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0129.png",
+      "bbox": [
+        3431,
+        1814,
+        121,
+        58
+      ],
+      "features": {
+        "bbox": [
+          3442,
+          1819,
+          99,
+          48
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.86,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0130.png",
+      "bbox": [
+        3281,
+        1814,
+        121,
+        58
+      ],
+      "features": {
+        "bbox": [
+          3292,
+          1819,
+          99,
+          48
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0131.png",
+      "bbox": [
+        3131,
+        1814,
+        121,
+        58
+      ],
+      "features": {
+        "bbox": [
+          3142,
+          1819,
+          99,
+          48
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0132.png",
+      "bbox": [
+        2981,
+        1814,
+        121,
+        58
+      ],
+      "features": {
+        "bbox": [
+          2992,
+          1819,
+          99,
+          48
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0133.png",
+      "bbox": [
+        5151,
+        1788,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          5162,
+          1793,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0134.png",
+      "bbox": [
+        4851,
+        1788,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          4862,
+          1793,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0135.png",
+      "bbox": [
+        4551,
+        1788,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          4562,
+          1793,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0136.png",
+      "bbox": [
+        4251,
+        1788,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          4262,
+          1793,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0137.png",
+      "bbox": [
+        3951,
+        1788,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3962,
+          1793,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0138.png",
+      "bbox": [
+        3701,
+        1788,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3712,
+          1793,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0139.png",
+      "bbox": [
+        6703,
+        1770,
+        89,
+        83
+      ],
+      "features": {
+        "bbox": [
+          6711,
+          1778,
+          73,
+          67
+        ],
+        "area": 4891,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0140.png",
+      "bbox": [
+        5629,
+        1750,
+        121,
+        59
+      ],
+      "features": {
+        "bbox": [
+          5640,
+          1755,
+          99,
+          49
+        ],
+        "area": 4851,
+        "depth": 1,
+        "fill_ratio": 0.86,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0141.png",
+      "bbox": [
+        5453,
+        1737,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          5458,
+          1748,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.86,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0142.png",
+      "bbox": [
+        3252,
+        1721,
+        52,
+        43
+      ],
+      "features": {
+        "bbox": [
+          3257,
+          1725,
+          42,
+          35
+        ],
+        "area": 1470,
+        "depth": 0,
+        "fill_ratio": 0.26,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0143.png",
+      "bbox": [
+        3177,
+        1721,
+        52,
+        43
+      ],
+      "features": {
+        "bbox": [
+          3182,
+          1725,
+          42,
+          35
+        ],
+        "area": 1470,
+        "depth": 0,
+        "fill_ratio": 0.26,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0144.png",
+      "bbox": [
+        3102,
+        1721,
+        52,
+        43
+      ],
+      "features": {
+        "bbox": [
+          3107,
+          1725,
+          42,
+          35
+        ],
+        "area": 1470,
+        "depth": 0,
+        "fill_ratio": 0.26,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0145.png",
+      "bbox": [
+        3633,
+        1688,
+        64,
+        56
+      ],
+      "features": {
+        "bbox": [
+          3639,
+          1693,
+          52,
+          46
+        ],
+        "area": 2392,
+        "depth": 0,
+        "fill_ratio": 0.81,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0146.png",
+      "bbox": [
+        6703,
+        1610,
+        89,
+        83
+      ],
+      "features": {
+        "bbox": [
+          6711,
+          1618,
+          73,
+          67
+        ],
+        "area": 4891,
+        "depth": 0,
+        "fill_ratio": 0.71,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0147.png",
+      "bbox": [
+        5920,
+        1587,
+        142,
+        59
+      ],
+      "features": {
+        "bbox": [
+          5933,
+          1592,
+          116,
+          49
+        ],
+        "area": 5684,
+        "depth": 0,
+        "fill_ratio": 0.81,
+        "type": "symbol",
+        "asp": 2.4
+      }
+    },
+    {
+      "file": "page_20_symbol_0148.png",
+      "bbox": [
+        5751,
+        1588,
+        121,
+        59
+      ],
+      "features": {
+        "bbox": [
+          5762,
+          1593,
+          99,
+          49
+        ],
+        "area": 4851,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0149.png",
+      "bbox": [
+        5451,
+        1588,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          5462,
+          1593,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0150.png",
+      "bbox": [
+        5151,
+        1588,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          5162,
+          1593,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0151.png",
+      "bbox": [
+        4851,
+        1588,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          4862,
+          1593,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0152.png",
+      "bbox": [
+        4551,
+        1588,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          4562,
+          1593,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0153.png",
+      "bbox": [
+        4251,
+        1588,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          4262,
+          1593,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0154.png",
+      "bbox": [
+        3951,
+        1588,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3962,
+          1593,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0155.png",
+      "bbox": [
+        3701,
+        1588,
+        120,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3712,
+          1593,
+          98,
+          49
+        ],
+        "area": 4802,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0156.png",
+      "bbox": [
+        3444,
+        1552,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          3449,
+          1563,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0157.png",
+      "bbox": [
+        3244,
+        1552,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          3249,
+          1563,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0158.png",
+      "bbox": [
+        2994,
+        1552,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          2999,
+          1563,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0159.png",
+      "bbox": [
+        3726,
+        1523,
+        73,
+        59
+      ],
+      "features": {
+        "bbox": [
+          3733,
+          1528,
+          59,
+          49
+        ],
+        "area": 2891,
+        "depth": 0,
+        "fill_ratio": 0.81,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0160.png",
+      "bbox": [
+        6703,
+        1463,
+        89,
+        83
+      ],
+      "features": {
+        "bbox": [
+          6711,
+          1471,
+          73,
+          67
+        ],
+        "area": 4891,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0161.png",
+      "bbox": [
+        5829,
+        1310,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          5834,
+          1321,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0162.png",
+      "bbox": [
+        5629,
+        1310,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          5634,
+          1321,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0163.png",
+      "bbox": [
+        5394,
+        1310,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          5399,
+          1321,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0164.png",
+      "bbox": [
+        5144,
+        1310,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          5149,
+          1321,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0165.png",
+      "bbox": [
+        4923,
+        1310,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          4928,
+          1321,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0166.png",
+      "bbox": [
+        4673,
+        1310,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          4678,
+          1321,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0167.png",
+      "bbox": [
+        4456,
+        1310,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          4461,
+          1321,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0168.png",
+      "bbox": [
+        4206,
+        1310,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          4211,
+          1321,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0169.png",
+      "bbox": [
+        3986,
+        1308,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          3991,
+          1319,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0170.png",
+      "bbox": [
+        3736,
+        1308,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          3741,
+          1319,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0171.png",
+      "bbox": [
+        3494,
+        1302,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          3499,
+          1313,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0172.png",
+      "bbox": [
+        3244,
+        1302,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          3249,
+          1313,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0173.png",
+      "bbox": [
+        2994,
+        1302,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          2999,
+          1313,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0174.png",
+      "bbox": [
+        5829,
+        1110,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          5834,
+          1121,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0175.png",
+      "bbox": [
+        5629,
+        1110,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          5634,
+          1121,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0176.png",
+      "bbox": [
+        5394,
+        1110,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          5399,
+          1121,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0177.png",
+      "bbox": [
+        5144,
+        1110,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          5149,
+          1121,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0178.png",
+      "bbox": [
+        4923,
+        1110,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          4928,
+          1121,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0179.png",
+      "bbox": [
+        4673,
+        1110,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          4678,
+          1121,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0180.png",
+      "bbox": [
+        4456,
+        1110,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          4461,
+          1121,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0181.png",
+      "bbox": [
+        4206,
+        1110,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          4211,
+          1121,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0182.png",
+      "bbox": [
+        3986,
+        1108,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          3991,
+          1119,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0183.png",
+      "bbox": [
+        3736,
+        1108,
+        58,
+        121
+      ],
+      "features": {
+        "bbox": [
+          3741,
+          1119,
+          48,
+          99
+        ],
+        "area": 4752,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0184.png",
+      "bbox": [
+        3494,
+        1052,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          3499,
+          1063,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0185.png",
+      "bbox": [
+        3244,
+        1052,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          3249,
+          1063,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0186.png",
+      "bbox": [
+        2994,
+        1052,
+        58,
+        120
+      ],
+      "features": {
+        "bbox": [
+          2999,
+          1063,
+          48,
+          98
+        ],
+        "area": 4704,
+        "depth": 1,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0187.png",
+      "bbox": [
+        3843,
+        1014,
+        56,
+        63
+      ],
+      "features": {
+        "bbox": [
+          3848,
+          1020,
+          46,
+          51
+        ],
+        "area": 2346,
+        "depth": 0,
+        "fill_ratio": 0.8,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0188.png",
+      "bbox": [
+        3160,
+        1013,
+        55,
+        64
+      ],
+      "features": {
+        "bbox": [
+          3165,
+          1019,
+          45,
+          52
+        ],
+        "area": 2340,
+        "depth": 0,
+        "fill_ratio": 0.81,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0189.png",
+      "bbox": [
+        2886,
+        1005,
+        45,
+        45
+      ],
+      "features": {
+        "bbox": [
+          2890,
+          1009,
+          37,
+          37
+        ],
+        "area": 1369,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0190.png",
+      "bbox": [
+        3842,
+        939,
+        58,
+        64
+      ],
+      "features": {
+        "bbox": [
+          3847,
+          945,
+          48,
+          52
+        ],
+        "area": 2496,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0191.png",
+      "bbox": [
+        3159,
+        939,
+        57,
+        63
+      ],
+      "features": {
+        "bbox": [
+          3164,
+          945,
+          47,
+          51
+        ],
+        "area": 2397,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0192.png",
+      "bbox": [
+        5597,
+        531,
+        17,
+        24
+      ],
+      "features": {
+        "bbox": [
+          5598,
+          533,
+          15,
+          20
+        ],
+        "area": 300,
+        "depth": 1,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.3
+      }
+    },
+    {
+      "file": "page_20_symbol_0193.png",
+      "bbox": [
+        5522,
+        531,
+        17,
+        24
+      ],
+      "features": {
+        "bbox": [
+          5523,
+          533,
+          15,
+          20
+        ],
+        "area": 300,
+        "depth": 1,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.3
+      }
+    },
+    {
+      "file": "page_20_symbol_0194.png",
+      "bbox": [
+        6512,
+        464,
+        36,
+        46
+      ],
+      "features": {
+        "bbox": [
+          6515,
+          468,
+          30,
+          38
+        ],
+        "area": 1140,
+        "depth": 0,
+        "fill_ratio": 0.62,
+        "type": "symbol",
+        "asp": 1.3
+      }
+    },
+    {
+      "file": "page_20_symbol_0195.png",
+      "bbox": [
+        6424,
+        464,
+        32,
+        46
+      ],
+      "features": {
+        "bbox": [
+          6427,
+          468,
+          26,
+          38
+        ],
+        "area": 988,
+        "depth": 0,
+        "fill_ratio": 0.27,
+        "type": "symbol",
+        "asp": 1.5
+      }
+    },
+    {
+      "file": "page_20_symbol_0196.png",
+      "bbox": [
+        6313,
+        464,
+        36,
+        46
+      ],
+      "features": {
+        "bbox": [
+          6316,
+          468,
+          30,
+          38
+        ],
+        "area": 1140,
+        "depth": 0,
+        "fill_ratio": 0.26,
+        "type": "symbol",
+        "asp": 1.3
+      }
+    },
+    {
+      "file": "page_20_symbol_0197.png",
+      "bbox": [
+        6132,
+        464,
+        155,
+        46
+      ],
+      "features": {
+        "bbox": [
+          6147,
+          468,
+          125,
+          38
+        ],
+        "area": 4750,
+        "depth": 0,
+        "fill_ratio": 0.62,
+        "type": "symbol",
+        "asp": 3.3
+      }
+    },
+    {
+      "file": "page_20_symbol_0198.png",
+      "bbox": [
+        5855,
+        464,
+        35,
+        46
+      ],
+      "features": {
+        "bbox": [
+          5858,
+          468,
+          29,
+          38
+        ],
+        "area": 1102,
+        "depth": 0,
+        "fill_ratio": 0.26,
+        "type": "symbol",
+        "asp": 1.3
+      }
+    },
+    {
+      "file": "page_20_symbol_0199.png",
+      "bbox": [
+        5729,
+        464,
+        36,
+        46
+      ],
+      "features": {
+        "bbox": [
+          5732,
+          468,
+          30,
+          38
+        ],
+        "area": 1140,
+        "depth": 0,
+        "fill_ratio": 0.62,
+        "type": "symbol",
+        "asp": 1.3
+      }
+    },
+    {
+      "file": "page_20_symbol_0200.png",
+      "bbox": [
+        5624,
+        464,
+        32,
+        46
+      ],
+      "features": {
+        "bbox": [
+          5627,
+          468,
+          26,
+          38
+        ],
+        "area": 988,
+        "depth": 0,
+        "fill_ratio": 0.27,
+        "type": "symbol",
+        "asp": 1.5
+      }
+    },
+    {
+      "file": "page_20_symbol_0201.png",
+      "bbox": [
+        5496,
+        464,
+        74,
+        46
+      ],
+      "features": {
+        "bbox": [
+          5503,
+          468,
+          60,
+          38
+        ],
+        "area": 2280,
+        "depth": 0,
+        "fill_ratio": 0.62,
+        "type": "symbol",
+        "asp": 1.6
+      }
+    },
+    {
+      "file": "page_20_symbol_0202.png",
+      "bbox": [
+        5837,
+        210,
+        121,
+        24
+      ],
+      "features": {
+        "bbox": [
+          5848,
+          212,
+          99,
+          20
+        ],
+        "area": 1980,
+        "depth": 0,
+        "fill_ratio": 0.59,
+        "type": "symbol",
+        "asp": 5.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0203.png",
+      "bbox": [
+        777,
+        207,
+        131,
+        48
+      ],
+      "features": {
+        "bbox": [
+          789,
+          211,
+          107,
+          40
+        ],
+        "area": 4280,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 2.7
+      }
+    },
+    {
+      "file": "page_20_symbol_0204.png",
+      "bbox": [
+        708,
+        208,
+        68,
+        46
+      ],
+      "features": {
+        "bbox": [
+          714,
+          212,
+          56,
+          38
+        ],
+        "area": 2128,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.5
+      }
+    },
+    {
+      "file": "page_20_symbol_0205.png",
+      "bbox": [
+        513,
+        208,
+        203,
+        46
+      ],
+      "features": {
+        "bbox": [
+          532,
+          212,
+          165,
+          38
+        ],
+        "area": 6270,
+        "depth": 0,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 4.3
+      }
+    },
+    {
+      "file": "page_20_symbol_0206.png",
+      "bbox": [
+        4267,
+        830,
+        32,
+        27
+      ],
+      "features": {
+        "bbox": [
+          4270,
+          832,
+          26,
+          23
+        ],
+        "area": 598,
+        "depth": 2,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0207.png",
+      "bbox": [
+        3903,
+        831,
+        62,
+        25
+      ],
+      "features": {
+        "bbox": [
+          3909,
+          833,
+          50,
+          21
+        ],
+        "area": 1050,
+        "depth": 2,
+        "fill_ratio": 0.9,
+        "type": "symbol",
+        "asp": 2.4
+      }
+    },
+    {
+      "file": "page_20_symbol_0208.png",
+      "bbox": [
+        3519,
+        831,
+        46,
+        25
+      ],
+      "features": {
+        "bbox": [
+          3523,
+          833,
+          38,
+          21
+        ],
+        "area": 798,
+        "depth": 2,
+        "fill_ratio": 0.83,
+        "type": "symbol",
+        "asp": 1.8
+      }
+    },
+    {
+      "file": "page_20_symbol_0209.png",
+      "bbox": [
+        3092,
+        831,
+        75,
+        25
+      ],
+      "features": {
+        "bbox": [
+          3099,
+          833,
+          61,
+          21
+        ],
+        "area": 1281,
+        "depth": 2,
+        "fill_ratio": 0.72,
+        "type": "symbol",
+        "asp": 2.9
+      }
+    },
+    {
+      "file": "page_20_symbol_0210.png",
+      "bbox": [
+        2943,
+        830,
+        32,
+        27
+      ],
+      "features": {
+        "bbox": [
+          2946,
+          832,
+          26,
+          23
+        ],
+        "area": 598,
+        "depth": 2,
+        "fill_ratio": 0.84,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0211.png",
+      "bbox": [
+        2153,
+        329,
+        159,
+        572
+      ],
+      "features": {
+        "bbox": [
+          2168,
+          384,
+          129,
+          462
+        ],
+        "area": 59598,
+        "depth": 2,
+        "fill_ratio": 0.47,
+        "type": "symbol",
+        "asp": 3.6
+      }
+    },
+    {
+      "file": "page_20_symbol_0212.png",
+      "bbox": [
+        4267,
+        763,
+        32,
+        26
+      ],
+      "features": {
+        "bbox": [
+          4270,
+          765,
+          26,
+          22
+        ],
+        "area": 572,
+        "depth": 2,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0213.png",
+      "bbox": [
+        3901,
+        763,
+        59,
+        26
+      ],
+      "features": {
+        "bbox": [
+          3906,
+          765,
+          49,
+          22
+        ],
+        "area": 1078,
+        "depth": 2,
+        "fill_ratio": 0.89,
+        "type": "symbol",
+        "asp": 2.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0214.png",
+      "bbox": [
+        3519,
+        763,
+        46,
+        26
+      ],
+      "features": {
+        "bbox": [
+          3523,
+          765,
+          38,
+          22
+        ],
+        "area": 836,
+        "depth": 2,
+        "fill_ratio": 0.84,
+        "type": "symbol",
+        "asp": 1.7
+      }
+    },
+    {
+      "file": "page_20_symbol_0215.png",
+      "bbox": [
+        3197,
+        763,
+        32,
+        26
+      ],
+      "features": {
+        "bbox": [
+          3200,
+          765,
+          26,
+          22
+        ],
+        "area": 572,
+        "depth": 2,
+        "fill_ratio": 0.81,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0216.png",
+      "bbox": [
+        3133,
+        763,
+        33,
+        26
+      ],
+      "features": {
+        "bbox": [
+          3136,
+          765,
+          27,
+          22
+        ],
+        "area": 594,
+        "depth": 2,
+        "fill_ratio": 0.71,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0217.png",
+      "bbox": [
+        3044,
+        763,
+        32,
+        27
+      ],
+      "features": {
+        "bbox": [
+          3047,
+          765,
+          26,
+          23
+        ],
+        "area": 598,
+        "depth": 2,
+        "fill_ratio": 0.84,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0218.png",
+      "bbox": [
+        2916,
+        763,
+        36,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2919,
+          765,
+          30,
+          22
+        ],
+        "area": 660,
+        "depth": 2,
+        "fill_ratio": 0.69,
+        "type": "symbol",
+        "asp": 1.4
+      }
+    },
+    {
+      "file": "page_20_symbol_0219.png",
+      "bbox": [
+        2664,
+        763,
+        32,
+        27
+      ],
+      "features": {
+        "bbox": [
+          2667,
+          765,
+          26,
+          23
+        ],
+        "area": 598,
+        "depth": 2,
+        "fill_ratio": 0.85,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0220.png",
+      "bbox": [
+        2532,
+        763,
+        32,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2535,
+          765,
+          26,
+          22
+        ],
+        "area": 572,
+        "depth": 2,
+        "fill_ratio": 0.69,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0221.png",
+      "bbox": [
+        2433,
+        763,
+        36,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2436,
+          765,
+          30,
+          22
+        ],
+        "area": 660,
+        "depth": 2,
+        "fill_ratio": 0.69,
+        "type": "symbol",
+        "asp": 1.4
+      }
+    },
+    {
+      "file": "page_20_symbol_0222.png",
+      "bbox": [
+        4267,
+        704,
+        32,
+        27
+      ],
+      "features": {
+        "bbox": [
+          4270,
+          706,
+          26,
+          23
+        ],
+        "area": 598,
+        "depth": 2,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0223.png",
+      "bbox": [
+        3896,
+        705,
+        52,
+        25
+      ],
+      "features": {
+        "bbox": [
+          3901,
+          707,
+          42,
+          21
+        ],
+        "area": 882,
+        "depth": 2,
+        "fill_ratio": 0.85,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0224.png",
+      "bbox": [
+        3519,
+        705,
+        46,
+        25
+      ],
+      "features": {
+        "bbox": [
+          3523,
+          707,
+          38,
+          21
+        ],
+        "area": 798,
+        "depth": 2,
+        "fill_ratio": 0.83,
+        "type": "symbol",
+        "asp": 1.8
+      }
+    },
+    {
+      "file": "page_20_symbol_0225.png",
+      "bbox": [
+        3146,
+        705,
+        32,
+        25
+      ],
+      "features": {
+        "bbox": [
+          3149,
+          707,
+          26,
+          21
+        ],
+        "area": 546,
+        "depth": 2,
+        "fill_ratio": 0.8,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0226.png",
+      "bbox": [
+        2987,
+        705,
+        109,
+        25
+      ],
+      "features": {
+        "bbox": [
+          2997,
+          707,
+          89,
+          21
+        ],
+        "area": 1869,
+        "depth": 2,
+        "fill_ratio": 0.8,
+        "type": "symbol",
+        "asp": 4.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0227.png",
+      "bbox": [
+        2777,
+        705,
+        35,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2780,
+          707,
+          29,
+          22
+        ],
+        "area": 638,
+        "depth": 2,
+        "fill_ratio": 0.69,
+        "type": "symbol",
+        "asp": 1.3
+      }
+    },
+    {
+      "file": "page_20_symbol_0228.png",
+      "bbox": [
+        2625,
+        701,
+        104,
+        31
+      ],
+      "features": {
+        "bbox": [
+          2635,
+          704,
+          84,
+          25
+        ],
+        "area": 2100,
+        "depth": 2,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 3.4
+      }
+    },
+    {
+      "file": "page_20_symbol_0229.png",
+      "bbox": [
+        4198,
+        494,
+        228,
+        214
+      ],
+      "features": {
+        "bbox": [
+          4220,
+          514,
+          184,
+          174
+        ],
+        "area": 32016,
+        "depth": 1,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0230.png",
+      "bbox": [
+        3291,
+        648,
+        46,
+        26
+      ],
+      "features": {
+        "bbox": [
+          3295,
+          650,
+          38,
+          22
+        ],
+        "area": 836,
+        "depth": 2,
+        "fill_ratio": 0.74,
+        "type": "symbol",
+        "asp": 1.7
+      }
+    },
+    {
+      "file": "page_20_symbol_0231.png",
+      "bbox": [
+        3203,
+        648,
+        32,
+        26
+      ],
+      "features": {
+        "bbox": [
+          3206,
+          650,
+          26,
+          22
+        ],
+        "area": 572,
+        "depth": 2,
+        "fill_ratio": 0.83,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0232.png",
+      "bbox": [
+        3012,
+        648,
+        31,
+        26
+      ],
+      "features": {
+        "bbox": [
+          3015,
+          650,
+          25,
+          22
+        ],
+        "area": 550,
+        "depth": 2,
+        "fill_ratio": 0.61,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0233.png",
+      "bbox": [
+        2951,
+        648,
+        46,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2955,
+          650,
+          38,
+          22
+        ],
+        "area": 836,
+        "depth": 2,
+        "fill_ratio": 0.84,
+        "type": "symbol",
+        "asp": 1.7
+      }
+    },
+    {
+      "file": "page_20_symbol_0234.png",
+      "bbox": [
+        2597,
+        648,
+        115,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2608,
+          650,
+          93,
+          22
+        ],
+        "area": 2046,
+        "depth": 2,
+        "fill_ratio": 0.6,
+        "type": "symbol",
+        "asp": 4.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0235.png",
+      "bbox": [
+        2476,
+        648,
+        64,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2482,
+          650,
+          52,
+          22
+        ],
+        "area": 1144,
+        "depth": 2,
+        "fill_ratio": 0.73,
+        "type": "symbol",
+        "asp": 2.4
+      }
+    },
+    {
+      "file": "page_20_symbol_0236.png",
+      "bbox": [
+        2362,
+        648,
+        53,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2367,
+          650,
+          43,
+          22
+        ],
+        "area": 946,
+        "depth": 2,
+        "fill_ratio": 0.69,
+        "type": "symbol",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0237.png",
+      "bbox": [
+        3415,
+        562,
+        271,
+        78
+      ],
+      "features": {
+        "bbox": [
+          3441,
+          569,
+          219,
+          64
+        ],
+        "area": 14016,
+        "depth": 1,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 3.4
+      }
+    },
+    {
+      "file": "page_20_symbol_0238.png",
+      "bbox": [
+        3965,
+        483,
+        55,
+        26
+      ],
+      "features": {
+        "bbox": [
+          3970,
+          485,
+          45,
+          22
+        ],
+        "area": 990,
+        "depth": 2,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0239.png",
+      "bbox": [
+        3494,
+        483,
+        48,
+        26
+      ],
+      "features": {
+        "bbox": [
+          3498,
+          485,
+          40,
+          22
+        ],
+        "area": 880,
+        "depth": 2,
+        "fill_ratio": 0.51,
+        "type": "symbol",
+        "asp": 1.8
+      }
+    },
+    {
+      "file": "page_20_symbol_0240.png",
+      "bbox": [
+        2909,
+        484,
+        47,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2913,
+          486,
+          39,
+          22
+        ],
+        "area": 858,
+        "depth": 2,
+        "fill_ratio": 0.67,
+        "type": "symbol",
+        "asp": 1.8
+      }
+    },
+    {
+      "file": "page_20_symbol_0241.png",
+      "bbox": [
+        2839,
+        484,
+        31,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2842,
+          486,
+          25,
+          22
+        ],
+        "area": 550,
+        "depth": 2,
+        "fill_ratio": 0.83,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0242.png",
+      "bbox": [
+        4267,
+        442,
+        45,
+        26
+      ],
+      "features": {
+        "bbox": [
+          4271,
+          444,
+          37,
+          22
+        ],
+        "area": 814,
+        "depth": 2,
+        "fill_ratio": 0.66,
+        "type": "symbol",
+        "asp": 1.7
+      }
+    },
+    {
+      "file": "page_20_symbol_0243.png",
+      "bbox": [
+        3949,
+        443,
+        45,
+        27
+      ],
+      "features": {
+        "bbox": [
+          3953,
+          445,
+          37,
+          23
+        ],
+        "area": 851,
+        "depth": 2,
+        "fill_ratio": 0.64,
+        "type": "symbol",
+        "asp": 1.6
+      }
+    },
+    {
+      "file": "page_20_symbol_0244.png",
+      "bbox": [
+        3564,
+        443,
+        32,
+        26
+      ],
+      "features": {
+        "bbox": [
+          3567,
+          445,
+          26,
+          22
+        ],
+        "area": 572,
+        "depth": 2,
+        "fill_ratio": 0.84,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0245.png",
+      "bbox": [
+        2892,
+        443,
+        69,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2898,
+          445,
+          57,
+          22
+        ],
+        "area": 1254,
+        "depth": 2,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 2.6
+      }
+    },
+    {
+      "file": "page_20_symbol_0246.png",
+      "bbox": [
+        2719,
+        443,
+        45,
+        27
+      ],
+      "features": {
+        "bbox": [
+          2723,
+          445,
+          37,
+          23
+        ],
+        "area": 851,
+        "depth": 2,
+        "fill_ratio": 0.65,
+        "type": "symbol",
+        "asp": 1.6
+      }
+    },
+    {
+      "file": "page_20_symbol_0247.png",
+      "bbox": [
+        4265,
+        394,
+        66,
+        26
+      ],
+      "features": {
+        "bbox": [
+          4271,
+          396,
+          54,
+          22
+        ],
+        "area": 1188,
+        "depth": 2,
+        "fill_ratio": 0.74,
+        "type": "symbol",
+        "asp": 2.5
+      }
+    },
+    {
+      "file": "page_20_symbol_0248.png",
+      "bbox": [
+        3942,
+        395,
+        44,
+        26
+      ],
+      "features": {
+        "bbox": [
+          3946,
+          397,
+          36,
+          22
+        ],
+        "area": 792,
+        "depth": 2,
+        "fill_ratio": 0.66,
+        "type": "symbol",
+        "asp": 1.6
+      }
+    },
+    {
+      "file": "page_20_symbol_0249.png",
+      "bbox": [
+        3564,
+        395,
+        32,
+        26
+      ],
+      "features": {
+        "bbox": [
+          3567,
+          397,
+          26,
+          22
+        ],
+        "area": 572,
+        "depth": 2,
+        "fill_ratio": 0.83,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0250.png",
+      "bbox": [
+        2846,
+        395,
+        35,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2849,
+          397,
+          29,
+          22
+        ],
+        "area": 638,
+        "depth": 2,
+        "fill_ratio": 0.7,
+        "type": "symbol",
+        "asp": 1.3
+      }
+    },
+    {
+      "file": "page_20_symbol_0251.png",
+      "bbox": [
+        2683,
+        395,
+        45,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2687,
+          397,
+          37,
+          22
+        ],
+        "area": 814,
+        "depth": 2,
+        "fill_ratio": 0.67,
+        "type": "symbol",
+        "asp": 1.7
+      }
+    },
+    {
+      "file": "page_20_symbol_0252.png",
+      "bbox": [
+        4041,
+        337,
+        55,
+        25
+      ],
+      "features": {
+        "bbox": [
+          4046,
+          339,
+          45,
+          21
+        ],
+        "area": 945,
+        "depth": 2,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 2.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0253.png",
+      "bbox": [
+        3813,
+        336,
+        28,
+        27
+      ],
+      "features": {
+        "bbox": [
+          3815,
+          338,
+          24,
+          23
+        ],
+        "area": 552,
+        "depth": 2,
+        "fill_ratio": 0.77,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0254.png",
+      "bbox": [
+        3494,
+        336,
+        48,
+        27
+      ],
+      "features": {
+        "bbox": [
+          3498,
+          338,
+          40,
+          23
+        ],
+        "area": 920,
+        "depth": 2,
+        "fill_ratio": 0.53,
+        "type": "symbol",
+        "asp": 1.7
+      }
+    },
+    {
+      "file": "page_20_symbol_0255.png",
+      "bbox": [
+        3004,
+        337,
+        31,
+        25
+      ],
+      "features": {
+        "bbox": [
+          3007,
+          339,
+          25,
+          21
+        ],
+        "area": 525,
+        "depth": 2,
+        "fill_ratio": 0.69,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0256.png",
+      "bbox": [
+        2735,
+        337,
+        47,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2739,
+          339,
+          39,
+          22
+        ],
+        "area": 858,
+        "depth": 2,
+        "fill_ratio": 0.67,
+        "type": "symbol",
+        "asp": 1.8
+      }
+    },
+    {
+      "file": "page_20_symbol_0257.png",
+      "bbox": [
+        2634,
+        337,
+        66,
+        25
+      ],
+      "features": {
+        "bbox": [
+          2640,
+          339,
+          54,
+          21
+        ],
+        "area": 1134,
+        "depth": 2,
+        "fill_ratio": 0.88,
+        "type": "symbol",
+        "asp": 2.6
+      }
+    },
+    {
+      "file": "page_20_symbol_0258.png",
+      "bbox": [
+        2860,
+        336,
+        47,
+        27
+      ],
+      "features": {
+        "bbox": [
+          2864,
+          338,
+          39,
+          23
+        ],
+        "area": 897,
+        "depth": 2,
+        "fill_ratio": 0.66,
+        "type": "symbol",
+        "asp": 1.7
+      }
+    },
+    {
+      "file": "page_20_symbol_0259.png",
+      "bbox": [
+        2219,
+        336,
+        27,
+        27
+      ],
+      "features": {
+        "bbox": [
+          2221,
+          338,
+          23,
+          23
+        ],
+        "area": 529,
+        "depth": 4,
+        "fill_ratio": 0.37,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0260.png",
+      "bbox": [
+        4047,
+        275,
+        55,
+        26
+      ],
+      "features": {
+        "bbox": [
+          4052,
+          277,
+          45,
+          22
+        ],
+        "area": 990,
+        "depth": 2,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 2.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0261.png",
+      "bbox": [
+        3807,
+        275,
+        28,
+        26
+      ],
+      "features": {
+        "bbox": [
+          3809,
+          277,
+          24,
+          22
+        ],
+        "area": 528,
+        "depth": 2,
+        "fill_ratio": 0.77,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0262.png",
+      "bbox": [
+        3494,
+        275,
+        48,
+        26
+      ],
+      "features": {
+        "bbox": [
+          3498,
+          277,
+          40,
+          22
+        ],
+        "area": 880,
+        "depth": 2,
+        "fill_ratio": 0.71,
+        "type": "symbol",
+        "asp": 1.8
+      }
+    },
+    {
+      "file": "page_20_symbol_0263.png",
+      "bbox": [
+        3004,
+        275,
+        31,
+        26
+      ],
+      "features": {
+        "bbox": [
+          3007,
+          277,
+          25,
+          22
+        ],
+        "area": 550,
+        "depth": 2,
+        "fill_ratio": 0.71,
+        "type": "symbol",
+        "asp": 1.1
+      }
+    },
+    {
+      "file": "page_20_symbol_0264.png",
+      "bbox": [
+        2860,
+        275,
+        47,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2864,
+          277,
+          39,
+          22
+        ],
+        "area": 858,
+        "depth": 2,
+        "fill_ratio": 0.67,
+        "type": "symbol",
+        "asp": 1.8
+      }
+    },
+    {
+      "file": "page_20_symbol_0265.png",
+      "bbox": [
+        2735,
+        275,
+        47,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2739,
+          277,
+          39,
+          22
+        ],
+        "area": 858,
+        "depth": 2,
+        "fill_ratio": 0.68,
+        "type": "symbol",
+        "asp": 1.8
+      }
+    },
+    {
+      "file": "page_20_symbol_0266.png",
+      "bbox": [
+        2634,
+        275,
+        66,
+        26
+      ],
+      "features": {
+        "bbox": [
+          2640,
+          277,
+          54,
+          22
+        ],
+        "area": 1188,
+        "depth": 2,
+        "fill_ratio": 0.87,
+        "type": "symbol",
+        "asp": 2.5
+      }
+    },
+    {
+      "file": "page_20_symbol_0267.png",
+      "bbox": [
+        2219,
+        274,
+        27,
+        28
+      ],
+      "features": {
+        "bbox": [
+          2221,
+          276,
+          23,
+          24
+        ],
+        "area": 552,
+        "depth": 4,
+        "fill_ratio": 0.37,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0268.png",
+      "bbox": [
+        4757,
+        226,
+        33,
+        26
+      ],
+      "features": {
+        "bbox": [
+          4760,
+          228,
+          27,
+          22
+        ],
+        "area": 594,
+        "depth": 2,
+        "fill_ratio": 0.69,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0269.png",
+      "bbox": [
+        4317,
+        227,
+        32,
+        25
+      ],
+      "features": {
+        "bbox": [
+          4320,
+          229,
+          26,
+          21
+        ],
+        "area": 546,
+        "depth": 2,
+        "fill_ratio": 0.81,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0270.png",
+      "bbox": [
+        3884,
+        227,
+        35,
+        25
+      ],
+      "features": {
+        "bbox": [
+          3887,
+          229,
+          29,
+          21
+        ],
+        "area": 609,
+        "depth": 2,
+        "fill_ratio": 0.69,
+        "type": "symbol",
+        "asp": 1.4
+      }
+    },
+    {
+      "file": "page_20_symbol_0271.png",
+      "bbox": [
+        3562,
+        227,
+        47,
+        25
+      ],
+      "features": {
+        "bbox": [
+          3566,
+          229,
+          39,
+          21
+        ],
+        "area": 819,
+        "depth": 2,
+        "fill_ratio": 0.86,
+        "type": "symbol",
+        "asp": 1.9
+      }
+    },
+    {
+      "file": "page_20_symbol_0272.png",
+      "bbox": [
+        2906,
+        227,
+        32,
+        25
+      ],
+      "features": {
+        "bbox": [
+          2909,
+          229,
+          26,
+          21
+        ],
+        "area": 546,
+        "depth": 2,
+        "fill_ratio": 0.68,
+        "type": "symbol",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0273.png",
+      "bbox": [
+        2153,
+        218,
+        158,
+        43
+      ],
+      "features": {
+        "bbox": [
+          2168,
+          222,
+          128,
+          35
+        ],
+        "area": 4480,
+        "depth": 1,
+        "fill_ratio": 0.82,
+        "type": "symbol",
+        "asp": 3.7
+      }
+    },
+    {
+      "file": "page_20_symbol_0274.png",
+      "bbox": [
+        3665,
+        180,
+        21,
+        36
+      ],
+      "features": {
+        "bbox": [
+          3667,
+          183,
+          17,
+          30
+        ],
+        "area": 510,
+        "depth": 2,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.8
+      }
+    },
+    {
+      "file": "page_20_symbol_0275.png",
+      "bbox": [
+        3571,
+        180,
+        83,
+        37
+      ],
+      "features": {
+        "bbox": [
+          3579,
+          183,
+          67,
+          31
+        ],
+        "area": 2077,
+        "depth": 2,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 2.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0276.png",
+      "bbox": [
+        3508,
+        180,
+        45,
+        37
+      ],
+      "features": {
+        "bbox": [
+          3512,
+          183,
+          37,
+          31
+        ],
+        "area": 1147,
+        "depth": 2,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.2
+      }
+    },
+    {
+      "file": "page_20_symbol_0277.png",
+      "bbox": [
+        6118,
+        273,
+        67,
+        94
+      ],
+      "features": {
+        "bbox": [
+          6124,
+          282,
+          55,
+          76
+        ],
+        "area": 4180,
+        "depth": 1,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.4
+      }
+    },
+    {
+      "file": "page_20_symbol_0278.png",
+      "bbox": [
+        5887,
+        276,
+        27,
+        68
+      ],
+      "features": {
+        "bbox": [
+          5889,
+          282,
+          23,
+          56
+        ],
+        "area": 1288,
+        "depth": 1,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 2.4
+      }
+    },
+    {
+      "file": "page_20_symbol_0279.png",
+      "bbox": [
+        5617,
+        254,
+        67,
+        93
+      ],
+      "features": {
+        "bbox": [
+          5623,
+          263,
+          55,
+          75
+        ],
+        "area": 4125,
+        "depth": 1,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.4
+      }
+    },
+    {
+      "file": "page_20_symbol_0280.png",
+      "bbox": [
+        5798,
+        158,
+        24,
+        24
+      ],
+      "features": {
+        "bbox": [
+          5800,
+          160,
+          20,
+          20
+        ],
+        "area": 400,
+        "depth": 0,
+        "fill_ratio": 0.7,
+        "type": "symbol",
+        "asp": 1.0
+      }
+    },
+    {
+      "file": "page_20_symbol_0281.png",
+      "bbox": [
+        6617,
+        393,
+        479,
+        276
+      ],
+      "features": {
+        "bbox": [
+          6663,
+          419,
+          387,
+          224
+        ],
+        "area": 86688,
+        "depth": 3,
+        "fill_ratio": 1.0,
+        "type": "symbol_solid",
+        "asp": 1.7
+      }
+    }
+  ]
+}

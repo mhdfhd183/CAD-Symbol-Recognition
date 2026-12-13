@@ -1,0 +1,26 @@
+{
+  "debug": {
+    "scale": 1.16,
+    "mode": "normal",
+    "n_parents": 3,
+    "n_leaves": 0,
+    "n_merged": 1,
+    "n_after_text_filter": 1,
+    "eps": "sparse",
+    "n_clusters": 1,
+    "n_noise": 0,
+    "cluster_sizes": {}
+  },
+  "symbols": [
+    {
+      "bbox": [
+        0,
+        58,
+        94,
+        58
+      ],
+      "cluster_id": 0,
+      "cluster_size": 1
+    }
+  ]
+}

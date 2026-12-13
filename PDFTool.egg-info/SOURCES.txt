@@ -1,0 +1,5 @@
+setup.py
+PDFTool.egg-info/PKG-INFO
+PDFTool.egg-info/SOURCES.txt
+PDFTool.egg-info/dependency_links.txt
+PDFTool.egg-info/top_level.txt
